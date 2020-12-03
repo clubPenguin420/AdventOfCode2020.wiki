@@ -3,5 +3,5 @@
 I will use this wiki to explain my solutions in detail.
 
 ## Day 1
-###  * Part One
-###  * Part Two
+    Part One
+    Part Two
