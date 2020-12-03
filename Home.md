@@ -3,6 +3,5 @@
 I will use this wiki to explain my solutions in detail.
 
 ## Day 1
-[Part One](https://github.com/clubPenguin420/AdventOfCode2020/wiki/Part-One-explanation)
-
-[Part Two](https://github.com/clubPenguin420/AdventOfCode2020/wiki/Part-Two-explanation)
+* [Part One](https://github.com/clubPenguin420/AdventOfCode2020/wiki/Part-One-explanation)
+* [Part Two](https://github.com/clubPenguin420/AdventOfCode2020/wiki/Part-Two-explanation)
