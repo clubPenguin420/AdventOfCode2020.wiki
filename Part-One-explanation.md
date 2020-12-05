@@ -1,1 +1,4 @@
-I did stuff
+(Code)[https://github.com/clubPenguin420/AdventOfCode2020/blob/main/Day%201/Part%20One/D1P1.java]
+
+
+The first part of the code is reading the file and saving all the years to an ArrayList. I am making sure that any number over 1793 doesn't get saved because the smallest number in the input is 227(so this part is a bit hardcoded, a more generalized algo would set the limit to 2020). After I load the input to the List I pass it to the function solve. In that method I am using a nested loop to go through every combination and looking for two years that add up to 2020, then returning the product(which is the answer to the puzzle). 
