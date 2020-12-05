@@ -1,0 +1,3 @@
+[Code](https://github.com/clubPenguin420/AdventOfCode2020/blob/main/Day%202/Part%20One/D2P1.java)
+
+So the first part is me reading from the file and instead of loading the input to an array, I figured I can just iterate each line and parse/solve it. So it goes through each line and removes the ':' and '-' chars and makes sure that there is a space in between each piece. There will be 4 parts that are saved to an array, the minimum, the maximum, the character being checked, and the password. Each part is sent to a method that iterates through each char in the password and counts how many times the wanted character occurs and returns true if the count is in the range [minimum, maximum].
